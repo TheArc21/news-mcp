@@ -1,7 +1,7 @@
 [project]
 name = "news-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "MCP server that serves live Google News headlines to Claude Desktop and other MCP clients"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
